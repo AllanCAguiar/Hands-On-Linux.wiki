@@ -9,6 +9,8 @@ Resultado Final:
 
 Dificuldades Encontradas:
 
+Arthur: O board não era reconhecido pelo arduino IDE, tivemos que modificar o blacklist.conf, além disso uma das nossas placas era o modelo errado.
 
 Contribuições:
+Todos os integrantes realizaram essa atividade essa atividade e o Allan submeteu a atividade no github.
 
