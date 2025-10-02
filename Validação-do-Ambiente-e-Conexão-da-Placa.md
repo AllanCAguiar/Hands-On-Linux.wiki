@@ -92,3 +92,28 @@ int ldrGetValue() {
 
 Apenas na lógica para executar apenas algumas vezes o led piscando. E a solution foi criar uma variável bool para alertar 
 quando o for do blink terminar.
+
+
+# 1.2 - Teste dO LDR
+
+ ```c
+
+#define LDR_PIN 34
+// Faça testes no sensor ldr para encontrar o valor maximo e atribua a variável ldrMax
+int ldrValue;
+
+void setup() {
+    Serial.begin(9600);
+    Serial.printf("SmartLamp Initialized.\n");
+    analogSetAttenuation(ADC_11db);
+
+    delay(1000);
+}
+
+// Função loop será executada infinitamente pelo ESP32
+void loop() {
+    ldrValue = analogRead(LDR_PIN);
+    Serial.println(ldrValue);
+    delay(500);
+}
+ ```
