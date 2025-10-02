@@ -87,6 +87,8 @@ int ldrGetValue() {
     // faça testes para encontrar o valor maximo do ldr (exemplo: aponte a lanterna do celular para o sensor)       
     // Atribua o valor para a variável ldrMax e utilize esse valor para a normalização
 }
-
-
 ```
+*Dificuldade encontradas:
+
+Apenas na lógica para executar apenas algumas vezes o led piscando. E a solution foi criar uma variável bool para alertar 
+quando o for do blink terminar.
