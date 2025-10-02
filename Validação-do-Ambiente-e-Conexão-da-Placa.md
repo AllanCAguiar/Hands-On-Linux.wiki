@@ -99,7 +99,6 @@ quando o for do blink terminar.
  ```c
 
 #define LDR_PIN 34
-// Faça testes no sensor ldr para encontrar o valor maximo e atribua a variável ldrMax
 int ldrValue;
 
 void setup() {
@@ -110,10 +109,13 @@ void setup() {
     delay(1000);
 }
 
-// Função loop será executada infinitamente pelo ESP32
 void loop() {
     ldrValue = analogRead(LDR_PIN);
     Serial.println(ldrValue);
     delay(500);
 }
  ```
+
+*Dificuldade encontradas:
+
+Um pouco de dificuldade na hora de montar o circuito. Mas foi resolvido sem grandes dificuldades.
