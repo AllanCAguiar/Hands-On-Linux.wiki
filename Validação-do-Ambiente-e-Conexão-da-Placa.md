@@ -113,8 +113,11 @@ void loop() {
     ldrValue = analogRead(LDR_PIN);
     Serial.println(ldrValue);
     delay(500);
+
 }
  ```
+![5114278788308077481](https://github.com/user-attachments/assets/865caa15-eda9-4cb6-b7a0-229d14af092d)
+
 
 *Dificuldade encontradas:
 
