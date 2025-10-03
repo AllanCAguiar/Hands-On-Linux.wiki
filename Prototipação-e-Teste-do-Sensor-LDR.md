@@ -1,6 +1,5 @@
 # 1.3 - Prototipação e Teste do Sensor LDR
-Reponsáveis: 
-* Arthur Silva Matias
+
 ## 1.3.1 - Código-fonte
 
  ```c
@@ -39,6 +38,9 @@ Essa tensão é então lida pelo pino analógico do
 ESP32.
 
 
-*Dificuldade encontradas:
+## Dificuldade encontradas:
 
 Um pouco de dificuldade na hora de montar o circuito. Mas foi resolvido sem grandes dificuldades.
+
+## Reponsáveis: 
+* Arthur Silva Matias
