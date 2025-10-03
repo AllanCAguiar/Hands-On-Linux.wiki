@@ -1,6 +1,6 @@
 # 2.2: Driver - Escrevendo para o Dispositivo
 
-### 2.2.1 - Descrição dos parâmetros utilizados na função usb_bulk_msg():
+## 2.2.1 - Descrição dos parâmetros utilizados na função usb_bulk_msg():
 * smartlamp_device: O dispositivo USB da lâmpada inteligente que queremos controlar
 * usb_out: O "canal" de saída usado para enviar comandos para a lâmpada
 * usb_out_buffer: O comando formatado que será enviado (ex: "SET_LED 100")
@@ -8,7 +8,7 @@
 * &actual_size: Onde a função nos informa quantos bytes foram realmente enviados
 * 0: Timeout - zero significa que a função espera forever até completar o envio
 
-### 2.2.2 - Código-fonte
+## 2.2.2 - Código-fonte
 
 ```c
 static int usb_write_serial(char *cmd, int param) {
@@ -30,19 +30,18 @@ static int usb_write_serial(char *cmd, int param) {
 }
 ```
 
-### 2.2.3 - Formato do Comando e o Caractere '\n' na SmartLamp
+## 2.2.3 - Formato do Comando e o Caractere '\n' na SmartLamp
 O formato do comando é:
 * ```COMANDO PARAM\n ```
 
 O \n (newline) serve como sinalizador de fim de mensagem para o dispositivo saber quando o comando está completo.
 
-### 2.2.4 - Prints
+## 2.2.4 - Prints
 TODO
 
-### 2.2.5 - Dificuldades
+## 2.2.5 - Dificuldades
 Foi um pouco complicado compreende o que cada parâmetro da função ```c usb_bulk_msg``` fazia. Mas com alguma pesquisa foi possível compreender a função.
 
-### 2.2.6 - Contribuições
+## 2.2.6 - Contribuições
 
-### 1.3.5 - Contribuições 
 O Arthur Silva fez a tarefa inteira
