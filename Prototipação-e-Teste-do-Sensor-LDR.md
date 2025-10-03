@@ -38,9 +38,9 @@ Essa tensão é então lida pelo pino analógico do
 ESP32.
 
 
-## Dificuldade encontradas:
+## 1.3.3 Dificuldade encontradas:
 
 Um pouco de dificuldade na hora de montar o circuito. Mas foi resolvido sem grandes dificuldades.
 
-## Reponsáveis: 
+## 1.3.4 Reponsáveis: 
 * Arthur Silva Matias
