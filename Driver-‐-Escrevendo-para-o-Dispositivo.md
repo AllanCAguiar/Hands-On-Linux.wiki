@@ -42,4 +42,7 @@ TODO
 ### 2.2.5 - Dificuldades
 Foi um pouco complicado compreende o que cada parâmetro da função ```c usb_bulk_msg``` fazia. Mas com alguma pesquisa foi possível compreender a função.
 
-### 2.2.6 - 
+### 2.2.6 - Contribuições
+
+### 1.3.5 - Contribuições 
+O Arthur Silva fez a tarefa inteira
