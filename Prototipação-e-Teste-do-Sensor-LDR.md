@@ -23,7 +23,7 @@ void loop() {
 }
  ```
 ![5114278788308077481](https://github.com/user-attachments/assets/865caa15-eda9-4cb6-b7a0-229d14af092d)
-## 1.3.2 Por que usar um resistor adicional?
+## 1.3.2 - Por que usar um resistor adicional?
 
 O LDR não gera um sinal elétrico por si só
 Ele apenas varia sua resistência com a quantidade
@@ -38,9 +38,9 @@ Essa tensão é então lida pelo pino analógico do
 ESP32.
 
 
-## 1.3.3 Dificuldade encontradas:
+## 1.3.3 - Dificuldade encontradas:
 
 Um pouco de dificuldade na hora de montar o circuito. Mas foi resolvido sem grandes dificuldades.
 
-## 1.3.4 Reponsáveis: 
+## 1.3.4 - Reponsáveis: 
 * Arthur Silva Matias
