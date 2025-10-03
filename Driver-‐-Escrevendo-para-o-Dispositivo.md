@@ -8,7 +8,7 @@
 * &actual_size: Onde a função nos informa quantos bytes foram realmente enviados
 * 0: Timeout - zero significa que a função espera forever até completar o envio
 
-### 2.2.2 Código fonte:
+### 2.2.2 Código-fonte
 
 ```c
 static int usb_write_serial(char *cmd, int param) {
