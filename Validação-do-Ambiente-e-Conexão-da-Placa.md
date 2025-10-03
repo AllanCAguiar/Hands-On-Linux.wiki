@@ -99,6 +99,7 @@ quando o for do blink terminar.
 # 1.2 - Prototipação e Teste do Sensor LDR
 Reponsáveis: 
 * Arthur Silva Matias
+## 1.2.2 - Código-fonte
 
  ```c
 
@@ -121,7 +122,7 @@ void loop() {
 }
  ```
 ![5114278788308077481](https://github.com/user-attachments/assets/865caa15-eda9-4cb6-b7a0-229d14af092d)
-### Por que usar um resistor adicional?
+## 1.2.3 Por que usar um resistor adicional?
 
 O LDR não gera um sinal elétrico por si só
 Ele apenas varia sua resistência com a quantidade
