@@ -130,8 +130,8 @@ de luz, i.e., mais luz gera menos resistência; menos
 luz gera maior resistência. O problema é que o ESP32 não consegue ler
 resistência, ele só consegue ler tensão elétrica, por isso usamos um divisor de tensão.
 No circuito, ligamos o LDR (que é um resistor variável)
-e um resistor fixo em série
-A tensão no meio dos dois (ponto de leitura) será
+e um resistor fixo em série.
+A tensão no ponto de leitura será
 proporcional à resistência do LDR
 Essa tensão é então lida pelo pino analógico do
 ESP32.
