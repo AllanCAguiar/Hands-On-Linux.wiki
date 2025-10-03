@@ -8,5 +8,4 @@
 
 ## 1.4.4 - Dificuldades encontradas
 
-## 1.4.5 - Responsáveis
-* Allan Carvalho de Aguiar
+## 1.4.5 - Contribuições
