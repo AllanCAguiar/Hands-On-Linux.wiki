@@ -31,3 +31,15 @@ static int usb_write_serial(char *cmd, int param) {
 ```
 
 ### 2.2.3 - Formato do Comando e o Caractere '\n' na SmartLamp
+O formato do comando é:
+* ```COMANDO PARAM\n ```
+
+O \n (newline) serve como sinalizador de fim de mensagem para o dispositivo saber quando o comando está completo.
+
+### 2.2.4 - Prints
+TODO
+
+### 2.2.5 - Dificuldades
+Foi um pouco complicado compreende o que cada parâmetro da função ```c usb_bulk_msg``` fazia. Mas com alguma pesquisa foi possível compreender a função.
+
+### 2.2.6 - 
