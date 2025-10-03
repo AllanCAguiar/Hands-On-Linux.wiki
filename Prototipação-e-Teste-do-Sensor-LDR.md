@@ -1,6 +1,6 @@
 # 1.3 - Prototipação e Teste do Sensor LDR
 
-### 1.3.1 Por que usar um resistor adicional?
+### 1.3.1 - Por que usar um resistor adicional?
 
 O LDR não gera um sinal elétrico por si só
 Ele apenas varia sua resistência com a quantidade
@@ -14,11 +14,11 @@ proporcional à resistência do LDR
 Essa tensão é então lida pelo pino analógico do
 ESP32.
 
-### 1.3.2 Prints do Monitor Serial
+### 1.3.2 - Prints do Monitor Serial
 ![5114278788308077481](https://github.com/user-attachments/assets/865caa15-eda9-4cb6-b7a0-229d14af092d)
 
 
-## 1.3.3 Código-fonte
+## 1.3.3 - Código-fonte
 
  ```c
 
