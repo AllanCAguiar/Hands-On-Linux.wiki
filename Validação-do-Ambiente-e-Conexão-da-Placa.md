@@ -28,6 +28,8 @@ Todos os integrantes realizaram essa atividade essa atividade e o Allan submeteu
 
 
 # 1.2 - Teste do LED
+Reponsáveis: 
+* Matheus Tenazor Arce
 
 ## 1.2.1 - Código-fonte
 
@@ -95,6 +97,8 @@ quando o for do blink terminar.
 
 
 # 1.2 - Prototipação e Teste do Sensor LDR
+Reponsáveis: 
+* Arthur Silva Matias
 
  ```c
 
@@ -129,7 +133,7 @@ e um resistor fixo em série
 A tensão no meio dos dois (ponto de leitura) será
 proporcional à resistência do LDR
 Essa tensão é então lida pelo pino analógico do
-ESP32
+ESP32.
 
 
 *Dificuldade encontradas:
