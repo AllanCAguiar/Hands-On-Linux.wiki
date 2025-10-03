@@ -1,8 +1,8 @@
 # 1.2 - Teste do LED
-Reponsáveis: 
-* Matheus Tenazor Arce
 
-## 1.2.1 - Código-fonte
+### 1.2.1 - Circuito
+
+### 1.2.2 - Código-fonte
 
 ```c
 // Defina os pinos de LED e LDR
@@ -61,7 +61,10 @@ int ldrGetValue() {
     // Atribua o valor para a variável ldrMax e utilize esse valor para a normalização
 }
 ```
-*Dificuldade encontradas:
+### 1.2.3 Dificuldade encontradas:
 
 Apenas na lógica para executar apenas algumas vezes o led piscando. E a solution foi criar uma variável bool para alertar 
 quando o for do blink terminar.
+
+### 1.2.4 Contribuições
+O Matheus Tenazor fez a tarefa inteira
