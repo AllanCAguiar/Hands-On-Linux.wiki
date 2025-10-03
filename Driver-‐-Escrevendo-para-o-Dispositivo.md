@@ -8,3 +8,26 @@
 * &actual_size: Onde a função nos informa quantos bytes foram realmente enviados
 * 0: Timeout - zero significa que a função espera forever até completar o envio
 
+### 2.2.2 Código fonte:
+
+```c
+static int usb_write_serial(char *cmd, int param) {
+    int ret, actual_size;
+    int message_len; 
+    printk(KERN_INFO "SmartLamp: Enviando comando: %s %d\n", cmd, param);
+    // TASK 2.2: Implemente o envio do comando para o dispositivo
+    // Dica: Formate o comando no buffer usb_out_buffer e envie usando usb_bulk_msg
+    // O formato esperado é: "COMANDO PARAMETRO\n"
+    sprintf(usb_out_buffer,"%s %d \n",cmd, param);
+    message_len = strlen(usb_out_buffer);
+    ret = usb_bulk_msg(smartlamp_device,usb_out,usb_out_buffer,message_len,&actual_size,0);
+    if (ret != 0){
+	printk(KERN_INFO "SmartLamp: Falha ao enviar o comando: %s %d\n", cmd,param);
+	return -1;
+    }
+
+    return 0;
+}
+```
+
+### 2.2.3 Formato do Comando e o Caractere '\n' na SmartLamp
