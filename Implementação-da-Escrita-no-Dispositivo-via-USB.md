@@ -42,7 +42,7 @@ O \n (newline) serve como sinalizador de fim de mensagem para o dispositivo sabe
 TODO
 
 ### 2.2.5 - Dificuldades encontradas
-Foi um pouco complicado compreende o que cada parâmetro da função ```c usb_bulk_msg``` fazia. Mas com alguma pesquisa foi possível compreender a função.
+Foi um pouco complicado compreende o que cada parâmetro da função ```usb_bulk_msg``` fazia. Mas com alguma pesquisa foi possível compreender a função.
 
 ### 2.2.6 - Contribuições
 O Arthur Silva fez a tarefa inteira
