@@ -36,7 +36,9 @@ O formato do comando é:
 
 O \n (newline) serve como sinalizador de fim de mensagem para o dispositivo saber quando o comando está completo.
 
-### 2.2.4 - Saída do dmesg
+### 2.2.4 - Compilação e saída do dmesg
+<img width="960" height="148" alt="compilacao" src="https://github.com/user-attachments/assets/8324dff7-1f65-4f8c-a70f-81fcbf32d97e" />
+
 TODO
 
 ### 2.2.5 - Dificuldades encontradas
