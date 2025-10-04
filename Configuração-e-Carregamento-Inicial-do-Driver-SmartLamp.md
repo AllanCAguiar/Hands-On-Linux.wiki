@@ -28,7 +28,7 @@ Configurar o blacklist para esse projeto é importante,pois sem ele o driver pad
 ### 2.1.5 - Dificuldades encontradas
 
 1) Identificar o VendorID e ProductID.
-2) Exectutar o make (Não habituado a usar Makefile)
+2) Executar o make (Não habituado a usar Makefile)
 
 As solucoes foram baseadas no chatGPT.
 
