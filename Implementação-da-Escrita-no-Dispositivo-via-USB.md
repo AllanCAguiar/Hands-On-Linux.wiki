@@ -41,7 +41,8 @@ O \n (newline) serve como sinalizador de fim de mensagem para o dispositivo sabe
 ### 2.2.4 - Compilação e saída do dmesg
 <img width="960" height="148" alt="compilacao" src="https://github.com/user-attachments/assets/8324dff7-1f65-4f8c-a70f-81fcbf32d97e" />
 
-TODO
+<img width="1100" height="185" alt="Screenshot_20251004_110550" src="https://github.com/user-attachments/assets/46782b6f-a069-4e77-b876-1cc67a840e1c" />
+
 
 ### 2.2.5 - Dificuldades encontradas
 Foi um pouco complicado compreende o que cada parâmetro da função ```usb_bulk_msg``` fazia. Mas com alguma pesquisa foi possível compreender a função.
