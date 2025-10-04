@@ -14,9 +14,13 @@ proporcional à resistência do LDR
 Essa tensão é então lida pelo pino analógico do
 ESP32.
 
-### 1.3.2 - Prints do Monitor Serial
+### 1.3.2 - Prints do Circuito Monitor Serial
 ![5114278788308077481](https://github.com/user-attachments/assets/865caa15-eda9-4cb6-b7a0-229d14af092d)
+* Muita luz
+<img width="1920" height="1080" alt="luz maxima" src="https://github.com/user-attachments/assets/8579aa00-3832-4014-bcdf-5308fe6bd131" />
 
+* Pouca luz
+<img width="517" height="282" alt="luz minima" src="https://github.com/user-attachments/assets/06b88225-4a80-4742-b514-ff276c0b8262" />
 
 ## 1.3.3 - Código-fonte
 
