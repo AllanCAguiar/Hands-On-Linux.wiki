@@ -2,6 +2,8 @@
 
 ### 1.2.1 - Circuito
 
+![WhatsApp Image 2025-10-04 at 10 22 32](https://github.com/user-attachments/assets/9db591a3-8de0-4ce8-a916-989c37c5f94f)
+
 ### 1.2.2 - Código-fonte
 
 ```c
