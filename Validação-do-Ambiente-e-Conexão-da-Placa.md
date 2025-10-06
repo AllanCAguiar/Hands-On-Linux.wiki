@@ -14,12 +14,10 @@
 Arthur: O board não era reconhecido pelo arduino IDE, tivemos que modificar o blacklist.conf, além disso uma das nossas placas era o modelo errado.
 
 ### 1.1.4 - Contribuições:
-Todos os integrantes realizaram essa atividade essa atividade e o Allan submeteu a atividade no github.
+Todos os integrantes abaixo realizaram essa atividade e o Allan submeteu a atividade no repositório. 
 
 Reponsáveis: 
 * Allan Carvalho de Aguiar
 * Arthur Silva Matias
 * Matheus Tenazor Arce
-* Carlos Gabriel Raposo Melo
 * Yenin Esther Rodriguez Pernalete
-* William dos Santos Gomes
