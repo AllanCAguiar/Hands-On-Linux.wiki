@@ -114,27 +114,28 @@ int getLdrValue(){
 
 
 ## 1.4.2 - Prints
-<img width="1920" height="1080" alt="Screenshot_20251004_101400" src="https://github.com/user-attachments/assets/ec7f8694-2352-4038-a8ba-77eae5afdcae" />
+<img width="1200" height="700" alt="Screenshot_20251004_101400" src="https://github.com/user-attachments/assets/ec7f8694-2352-4038-a8ba-77eae5afdcae" />
 
 Figura 1 - Retorno do comando SET_LED X
 
-<img width="1920" height="1080" alt="Screenshot_20251004_101751" src="https://github.com/user-attachments/assets/57577980-6c0b-4b83-9a31-6511fc848f6b" />
+
+<img width="1200" height="700" alt="Screenshot_20251004_101751" src="https://github.com/user-attachments/assets/57577980-6c0b-4b83-9a31-6511fc848f6b" />
 
 Figura 2 - Retorno do comando GET_LED (o código estava com um erro de digitacão)
 
 
-<img width="1920" height="1080" alt="Screenshot_20251004_101527" src="https://github.com/user-attachments/assets/8c714db3-1163-4e69-a1a3-028a726796eb" />
+<img width="1200" height="700" alt="Screenshot_20251004_101527" src="https://github.com/user-attachments/assets/8c714db3-1163-4e69-a1a3-028a726796eb" />
 
 Figura 3 - Retorno do comando GET_LDR
 
 
-<img width="1920" height="1080" alt="Screenshot_20251004_101550" src="https://github.com/user-attachments/assets/6dcf5155-36a3-488d-a350-c4f784c8ffb7" />
+<img width="1200" height="700" alt="Screenshot_20251004_101550" src="https://github.com/user-attachments/assets/6dcf5155-36a3-488d-a350-c4f784c8ffb7" />
 
 Figura 4 - Retorno do comando SET_THRESHOLD X
 
-<img width="1920" height="1080" alt="Screenshot_20251004_101625" src="https://github.com/user-attachments/assets/80617e8f-7523-42ec-8eff-9418bffd6022" />
+<img width="1200" height="700" alt="Screenshot_20251004_101625" src="https://github.com/user-attachments/assets/80617e8f-7523-42ec-8eff-9418bffd6022" />
 
-Figura 4 - Retorno do comando GET_THRESHOLD
+Figura 5 - Retorno do comando GET_THRESHOLD
 
 ## 1.4.3 - Como a normalização foi feita
 Os valores foram normalizados usando a funcão map do C
