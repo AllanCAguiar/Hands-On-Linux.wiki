@@ -114,7 +114,7 @@ int getLdrValue(){
 
 
 ## 1.4.2 - Prints
-<img width="1500" height="700" alt="Screenshot_20251004_101400" src="https://github.com/user-attachments/assets/ec7f8694-2352-4038-a8ba-77eae5afdcae" />
+<img width="1500" height="900" alt="Screenshot_20251004_101400" src="https://github.com/user-attachments/assets/ec7f8694-2352-4038-a8ba-77eae5afdcae" />
 
 Figura 1 - Retorno do comando SET_LED X
 
