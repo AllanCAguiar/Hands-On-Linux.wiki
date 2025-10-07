@@ -3,7 +3,7 @@
 ### 1.1.1 - Configurações Realizadas na Arduino IDE:
   - Placa: ESP32-32X
   - Porta: /dev/ttyUSB0
-  - Board: ESP32 Dev Module
+  - Board: Node32s
 
 ### 1.1.2 - Resultado final
 
